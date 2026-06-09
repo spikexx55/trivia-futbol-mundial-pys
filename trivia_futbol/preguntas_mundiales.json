@@ -1,0 +1,3502 @@
+[
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "correcta": "Brasil",
+    "incorrecta1": "Italia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2006?",
+    "correcta": "Alemania",
+    "incorrecta1": "Rusia",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2010?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Alemania",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2022?",
+    "correcta": "Catar",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Suiza",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1930?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Italia",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "correcta": "Italia",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Alemania Occidental",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1950?",
+    "correcta": "Brasil",
+    "incorrecta1": "Chile",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1954?",
+    "correcta": "1950s",
+    "incorrecta1": "1940s",
+    "incorrecta2": "1960s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Suecia?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "correcta": "Brasil",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "México",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1970?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania Occidental?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "correcta": "Argentina",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1982?",
+    "correcta": "España",
+    "incorrecta1": "Estados Unidos",
+    "incorrecta2": "Corea del Sur y Japón",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1986?",
+    "correcta": "1980s",
+    "incorrecta1": "1970s",
+    "incorrecta2": "1990s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Italia?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "correcta": "Brasil",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1998?",
+    "correcta": "Francia",
+    "incorrecta1": "Sudáfrica",
+    "incorrecta2": "Rusia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2002?",
+    "correcta": "2000s",
+    "incorrecta1": "1990s",
+    "incorrecta2": "2010s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Alemania?",
+    "correcta": "Italia",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "correcta": "España",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 2014?",
+    "correcta": "Brasil",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Francia",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 2018?",
+    "correcta": "2010s",
+    "incorrecta1": "2000s",
+    "incorrecta2": "2020s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Catar?",
+    "correcta": "Argentina",
+    "incorrecta1": "Uruguay",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1930?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Italia",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1934?",
+    "correcta": "Italia",
+    "incorrecta1": "Suiza",
+    "incorrecta2": "Chile",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1938?",
+    "correcta": "1930s",
+    "incorrecta1": "1920s",
+    "incorrecta2": "1940s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Brasil?",
+    "correcta": "Uruguay",
+    "incorrecta1": "Inglaterra",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "Brasil",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1958?",
+    "correcta": "Suecia",
+    "incorrecta1": "México",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1962?",
+    "correcta": "1960s",
+    "incorrecta1": "1950s",
+    "incorrecta2": "1970s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Inglaterra?",
+    "correcta": "Inglaterra",
+    "incorrecta1": "Italia",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "correcta": "Brasil",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Argentina",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1974?",
+    "correcta": "Alemania Occidental",
+    "incorrecta1": "México",
+    "incorrecta2": "Estados Unidos",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1978?",
+    "correcta": "1970s",
+    "incorrecta1": "1960s",
+    "incorrecta2": "1980s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en España?",
+    "correcta": "Italia",
+    "incorrecta1": "Francia",
+    "incorrecta2": "España",
+    "muyIncorrecta": "China"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial de 1986?",
+    "correcta": "Argentina",
+    "incorrecta1": "Alemania Occidental",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Paraguay"
+  },
+  {
+    "pregunta": "¿Qué país organizó el Mundial de 1990?",
+    "correcta": "Italia",
+    "incorrecta1": "Corea del Sur y Japón",
+    "incorrecta2": "Sudáfrica",
+    "muyIncorrecta": "Finlandia"
+  },
+  {
+    "pregunta": "¿En qué década se disputó el Mundial de 1994?",
+    "correcta": "1990s",
+    "incorrecta1": "1980s",
+    "incorrecta2": "2000s",
+    "muyIncorrecta": "1890s"
+  },
+  {
+    "pregunta": "¿Qué selección fue campeona en el Mundial celebrado en Francia?",
+    "correcta": "Francia",
+    "incorrecta1": "Alemania",
+    "incorrecta2": "Uruguay",
+    "muyIncorrecta": "China"
+  }
+]

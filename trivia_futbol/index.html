@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="https://use.typekit.net/hhf2jkv.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="logo.png" class="logo" alt="Picoteo y Salseo">
+
+    <div class="player-row">
+        <input
+            type="text"
+            id="playerName"
+            placeholder="ESCRIBE EL NOMBRE DEL PLAYER"
+        >
+
+        <button
+            class="add-btn"
+            onclick="addPlayer()"
+        >
+            +
+        </button>
+    </div>
+
+    <table id="scoreTable">
+        <thead>
+            <tr>
+                <th>PJ</th>
+                <th>PUNTOS</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <button
+        id="questionBtn"
+        onclick="nuevaPregunta()"
+    >
+        NUEVA PREGUNTA
+    </button>
+
+    <div id="questionArea"></div>
+
+    <h3>HISTORIAL</h3>
+
+    <div id="history"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

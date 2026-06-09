@@ -1,0 +1,3502 @@
+[
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2022?",
+    "correcta": "Argentina",
+    "incorrecta1": "Francia",
+    "incorrecta2": "Croacia",
+    "muyIncorrecta": "Andorra"
+  },
+  {
+    "pregunta": "¿Qué selección ganó el Mundial 2018?",
+    "correcta": "Francia",
+    "incorrecta1": "Croacia",
+    "incorrecta2": "Bélgica",
+    "muyIncorrecta": "Narnia"
+  },
+  {
+    "pregunta": "¿Qué club juega en Anfield?",
+    "correcta": "Liverpool",
+    "incorrecta1": "Everton",
+    "incorrecta2": "Arsenal",
+    "muyIncorrecta": "Springfield FC"
+  },
+  {
+    "pregunta": "¿Qué club juega en Old Trafford?",
+    "correcta": "Manchester United",
+    "incorrecta1": "Manchester City",
+    "incorrecta2": "Chelsea",
+    "muyIncorrecta": "Jurassic FC"
+  },
+  {
+    "pregunta": "¿Quién es el máximo goleador de la Champions League?",
+    "correcta": "Cristiano Ronaldo",
+    "incorrecta1": "Lionel Messi",
+    "incorrecta2": "Robert Lewandowski",
+    "muyIncorrecta": "Bob Esponja"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial 2010?",
+    "correcta": "España",
+    "incorrecta1": "Países Bajos",
+    "incorrecta2": "Alemania",
+    "muyIncorrecta": "Mordor"
+  },
+  {
+    "pregunta": "¿Qué país ganó el Mundial 2014?",
+    "correcta": "Alemania",
+    "incorrecta1": "Argentina",
+    "incorrecta2": "Brasil",
+    "muyIncorrecta": "Wakanda"
+  },
+  {
+    "pregunta": "¿Qué club tiene más Champions League?",
+    "correcta": "Real Madrid",
+    "incorrecta1": "Milan",
+    "incorrecta2": "Liverpool",
+    "muyIncorrecta": "Pokemon FC"
+  },
+  {
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010 para España?",
+    "correcta": "Andrés Iniesta",
+    "incorrecta1": "David Villa",
+    "incorrecta2": "Xavi",
+    "muyIncorrecta": "Goku"
+  },
+  {
+    "pregunta": "¿Cuántos jugadores tiene un equipo en el campo al comenzar?",
+    "correcta": "11",
+    "incorrecta1": "10",
+    "incorrecta2": "12",
+    "muyIncorrecta": "37"
+  }
+]
